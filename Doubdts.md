@@ -14,4 +14,4 @@ Here you will find some tips to use this app.
 - You can do it putting before the answer/s you want `$`. E.g: `$a. This is answer one` or `$b. This is answer two`
 
 ## Example of code
-Check it here: 
+Check it here: [example of code](https://github.com/gitblanc/Preguntator/wiki/Example-of-code)
