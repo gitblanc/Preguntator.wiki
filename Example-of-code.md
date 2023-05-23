@@ -1,7 +1,7 @@
 Notes: 
 - `?.` Indicates a question
-- `a.`, `b.`, `c.` ...` Indicates an answer
-- `$a.`, `$b.`, `$c.` ...` Indicates a correct answer
+- `a.`, `b.`, `c.` ... Indicates an answer
+- `$a.`, `$b.`, `$c.` ... Indicates a correct answer
 ````
 ?: Nodejs mejora la concurrencia porque su arquitectura se basa:
 $a. Un solo hilo de ejecución con bucle de eventos
