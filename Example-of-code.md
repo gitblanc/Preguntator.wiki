@@ -1,6 +1,6 @@
 Notes: 
 
-<img src="https://github.com/gitblanc/Preguntator/assets/87705461/8b692a9c-721e-4500-897a-cb71716453e3" width="8%" height="8%" align="right">
+<img src="https://github.com/gitblanc/Preguntator/assets/87705461/8b692a9c-721e-4500-897a-cb71716453e3" width="20%" height="20%" align="right">
 
 - `?.` Indicates a question
 - `a.`, `b.`, `c.` ... Indicates an answer
