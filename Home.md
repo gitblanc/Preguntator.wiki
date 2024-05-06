@@ -7,7 +7,7 @@ I hope this app can help more people than me and is useful for them to pass exam
 
 If you have any doubts please visit [doubts page](https://github.com/gitblanc/Preguntator/wiki/Doubts)
 
-Create PULL REQUESTS to the folder `/examples` if you would like to see your subjects here :D
+Create **PULL requests** to the folder `/examples` if you would like to see your subjects here :D
 
 If you like this you can consider supporting me sending me some BTC or buying me a coffee for my university resting time :)
 
