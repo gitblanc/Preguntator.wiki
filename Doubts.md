@@ -22,6 +22,10 @@ Here you will find some tips to use this app.
 [numbersix_image.png]
 ...
 ```
+> Then you must load them using the File Uploader option:
+
+![image](https://github.com/gitblanc/Preguntator/assets/87705461/4b97ec95-27d3-49a2-8713-140193703981)
+
 
 ## Example of code
 Check it here: [example of code](https://github.com/gitblanc/Preguntator/wiki/Example-of-code)
