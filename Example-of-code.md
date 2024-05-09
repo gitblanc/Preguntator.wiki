@@ -7,12 +7,14 @@ Notes:
 - `$a.`, `$b.`, `$c.` ... Indicates a correct answer
 ````
 ?: Nodejs mejora la concurrencia porque su arquitectura se basa:
+[nodejs.png]
 $a. Un solo hilo de ejecución con bucle de eventos
 b. Dos hilos de ejecución con bucle de eventos
 c. Un solo hilo de ejecución sin bucle de eventos
 d. Dos hilos de ejecución con bucles de eventos
 
 ?: En Nodejs la función require se utiliza para:
+[aceituna.jpg]
 a. Probar cosas
 $b. Importar módulos
 c. Comer mandarinas
