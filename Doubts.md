@@ -13,5 +13,15 @@ Here you will find some tips to use this app.
 ## How do I set up the correct answers?
 - You can do it putting before the answer/s you want `$`. E.g: `$a. This is answer one` or `$b. This is answer two`
 
+## How do I add an image?
+
+> The images are temporally stored in your browser, so first you should add after a question the image name between brackets like:
+
+```shell
+?: Why is the number six so scared?
+[numbersix_image.png]
+...
+```
+
 ## Example of code
 Check it here: [example of code](https://github.com/gitblanc/Preguntator/wiki/Example-of-code)
